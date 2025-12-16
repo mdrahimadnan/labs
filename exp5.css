@@ -1,0 +1,67 @@
+/* ---------- NAVBAR ---------- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  background: #222;
+  color: white;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* ---------- MAIN CONTENT ---------- */
+.content {
+  padding: 40px 20px;
+}
+
+/* ---------- FOOTER ---------- */
+.footer {
+  background: #222;
+  color: white;
+  padding: 20px;
+  margin-top: 30px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.footer a {
+  color: #ddd;
+  text-decoration: none;
+}
+
+
+@media (max-width: 700px) {
+  /* Navbar becomes vertical */
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav-links {
+    margin-top: 10px;
+  }
+
+  /* Footer grid becomes 1 column */
+  .footer-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}

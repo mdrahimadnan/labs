@@ -1,0 +1,19 @@
+function showGreeting() {
+  const name = document.getElementById("nameInput").value;
+  const mood = document.getElementById("moodInput").value;
+  const msg = document.getElementById("greetingMsg");
+
+  // Time-based greeting
+  const hour = new Date().getHours();
+  let timeGreeting;
+
+  if (hour < 12) timeGreeting = "Good Morning";
+  else if (hour < 18) timeGreeting = "Good Afternoon";
+  else timeGreeting = "Good Evening";
+
+  // Final message
+  msg.innerHTML = `${timeGreeting}, ${name}! It's great to know you're feeling ${mood}.`;
+
+  // Show with animation
+  msg.classList.add("show");
+}

@@ -1,0 +1,44 @@
+/* LIGHT THEME (default) */
+:root {
+  --bg: #fff;
+  --text: #222;
+  --card: #f2f2f2;
+}
+
+/* DARK THEME OVERRIDE */
+body.dark {
+  --bg: #1e1e1e;
+  --text: #eee;
+  --card: #2a2a2a;
+}
+
+/* BASIC PAGE STYLES */
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, sans-serif;
+  margin: 0;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+}
+
+button {
+  padding: 6px 12px;
+  border: none;
+  background: var(--text);
+  color: var(--bg);
+  cursor: pointer;
+}
+
+/* MAIN CONTENT */
+main {
+  background: var(--card);
+  margin: 20px;
+  padding: 15px;
+  border-radius: 6px;
+}
